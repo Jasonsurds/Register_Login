@@ -1,0 +1,17 @@
+body {
+  background-color: #1a1a1a;
+  color: aliceblue;
+}
+.login-container {
+  width: 400px;
+  padding: 30px;
+  border: 1px solid #1d7f8d;
+  border-radius: 10px;
+  background-color: #252525;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-container form button {
+  background-color: #1a2c2f;
+  border: 1px solid #1d7f8d;
+}
